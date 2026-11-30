@@ -390,3 +390,5 @@ html[data-theme=dark] .device-link{color:var(--accent-copy)}
  @keyframes persona-cursor-frames{to{background-position:0 -1140px}}
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:reduce){body{cursor:url('/assets/cursors/persona5-normal.cur') 11 9,auto}a[href],button,[role="button"],select,input[type="button"],input[type="submit"]{cursor:url('/assets/cursors/persona5-link.cur') 15 15,pointer}.persona-cursor{display:none}}
+.project-status{display:inline-flex;align-self:flex-start;max-width:100%;margin:0 0 12px;padding:4px 8px;border:1px solid color-mix(in srgb,var(--red) 45%,transparent);background:color-mix(in srgb,var(--red) 10%,transparent);color:var(--red);font-size:9px;font-weight:800;letter-spacing:.65px;line-height:1.35}
+.project-status-detail{margin:14px 0 0}

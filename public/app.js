@@ -71,7 +71,9 @@ function renderCard(project) {
   const title = element('h3', '', project.title);
   const bottom = element('div', 'card-bottom');
   bottom.append(tags(project.stack.slice(0, 3)));
-  body.append(topline, title, element('p', '', project.summary), bottom);
+  body.append(topline, title);
+  if (project.status) body.append(element('span', 'project-status', project.status));
+  body.append(element('p', '', project.summary), bottom);
   link.append(cover, body);
   article.append(link);
   return article;
@@ -137,7 +139,9 @@ function openProject(project) {
   const content = $('#dialog-content');
   const title = element('h2', '', project.title); title.id = 'dialog-title';
   const fragment = document.createDocumentFragment();
-  fragment.append(element('p', 'dialog-kicker', categoryLabels[project.category] + ' / CASE FILE ' + String(projects.indexOf(project) + 1).padStart(2, '0')), title, element('p', 'dialog-summary', project.summary), tags(project.stack));
+  fragment.append(element('p', 'dialog-kicker', categoryLabels[project.category] + ' / CASE FILE ' + String(projects.indexOf(project) + 1).padStart(2, '0')), title);
+  if (project.status) fragment.append(element('span', 'project-status project-status-detail', project.status));
+  fragment.append(element('p', 'dialog-summary', project.summary), tags(project.stack));
   if (project.image) {
     const image = element('img', 'dialog-image');
     image.src = project.image; image.alt = project.imageAlt || project.title;

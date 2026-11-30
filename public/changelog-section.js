@@ -2,6 +2,12 @@ import { language, locale, t, translateTree } from './i18n.js';
 
 const entries = [
   {
+    date: '2026-11-30', category: 'project', tag: 'PROYEK',
+    title: 'Ruang Layanan mendapat pratinjau dan status pengembangan',
+    summary: 'Kartu Ruang Layanan kini menampilkan pratinjau dashboard dan status “Masih dikembangkan”.',
+    details: ['Halaman detail merangkum alur pengajuan, peninjauan, keputusan, dan riwayat audit.'],
+  },
+  {
     date: '2026-11-05', category: 'project', tag: 'PROYEK',
     title: 'Desain Figma Nusa Rasa ditautkan',
     summary: 'Detail proyek Nusa Rasa kini memiliki tautan langsung ke desain Figma.',

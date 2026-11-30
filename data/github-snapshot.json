@@ -204,6 +204,23 @@
       "fork": false,
       "archived": false,
       "topics": []
+    },
+    {
+      "name": "ruang-layanan",
+      "description": "Demo aplikasi internal untuk mengelola permintaan layanan dari pengajuan hingga keputusan, lengkap dengan riwayat audit.",
+      "html_url": "https://github.com/AtillaKuncoroDjati/ruang-layanan",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-30T00:00:00+07:00",
+      "pushed_at": "2026-11-30T00:00:00+07:00",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "nodejs",
+        "sqlite",
+        "service-requests"
+      ]
     }
   ],
   "release": {
@@ -211,7 +228,7 @@
     "html_url": "https://github.com/AtillaKuncoroDjati/Bening-Studio/releases/tag/v2.2.0",
     "published_at": "2026-09-23T12:19:45Z"
   },
-  "updatedAt": "2026-10-10T04:53:53.139133+00:00",
+  "updatedAt": "2026-11-30T00:00:00+07:00",
   "stale": false,
   "releases": {
     "Bening-Studio": {
