@@ -48,6 +48,7 @@ export const english = {
   'Navigasi utama':'Main navigation',
   'Karya':'Projects','Tentang':'About','Kemampuan':'Skills','Rekam jejak':'Journey','Bahasa':'Language',
   'Gunakan tema terang':'Switch to light theme','Gunakan tema gelap':'Switch to dark theme',
+  'Ke atas':'Back to top','Ke bawah':'Go to bottom',
   'Membangun pengalaman.':'Building experiences.','Selalu bereksperimen.':'Always experimenting.',
   'Pilih bidang yang ingin kamu kenali':'Choose a focus to explore',
   'Dari antarmuka hingga alur aplikasi. Saya membangun website dengan HTML, CSS, JavaScript, React, PHP, dan Laravel.':'From interfaces to application flows. I build websites with HTML, CSS, JavaScript, React, PHP, and Laravel.',

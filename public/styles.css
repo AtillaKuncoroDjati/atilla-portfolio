@@ -181,6 +181,7 @@ html[data-motion=off] .reveal-pending{opacity:1;transform:none}
 html[data-motion=off] .about-passport{transform:rotate(-3deg)}
 html[data-motion=off] .project-card:hover,html[data-motion=off] .record-card:hover{translate:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal-pending{opacity:1!important;transform:none!important}.portrait-tilt{transform:rotate(6deg)}}
+.page-jump{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:35;display:grid;gap:10px}.page-jump button{display:grid;place-items:center;width:48px;height:48px;padding:0;border:2px solid var(--ink);background:var(--paper);color:var(--ink);box-shadow:4px 4px 0 var(--red);font-size:25px;font-weight:800;line-height:1;transition:transform .16s,background .16s,color .16s}.page-jump button:hover{transform:translate(-2px,-2px);background:var(--red);color:#fff}.page-jump button:active{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--red)}@media(max-width:700px){.page-jump{right:max(12px,env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));gap:8px}.page-jump button{width:44px;height:44px;font-size:23px}}
 
 /* Appearance controls, technology marks, and public GitHub activity */
 :root{--surface:#f3efe6;--panel:#faf7f0;--on-surface:#121215;--copy:#625d62;--border:#c7c0b8;--accent-copy:#b11828}

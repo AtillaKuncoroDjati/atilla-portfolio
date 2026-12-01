@@ -93,6 +93,12 @@ function updateActiveNavigation(atBottom) {
 function updateProgress() {
   const length = document.documentElement.scrollHeight - innerHeight;
   const progress = length > 0 ? Math.min(1, Math.max(0, scrollY / length)) : 0;
+  const jumpTop = document.querySelector('#jump-top');
+  const jumpBottom = document.querySelector('#jump-bottom');
+  if (jumpTop && jumpBottom) {
+    jumpTop.hidden = scrollY < 240;
+    jumpBottom.hidden = length <= 0 || scrollY >= length - 120;
+  }
   updateActiveNavigation(length > 0 && scrollY >= length - 2);
   document.querySelector('#reading-progress').style.transform = `scaleX(${progress})`;
   siteHeader.classList.toggle('is-scrolled', scrollY > 40);
@@ -102,11 +108,25 @@ function scheduleProgress() { if (!scrollFrame) scrollFrame = requestAnimationFr
 addEventListener('scroll', scheduleProgress, {passive: true});
 addEventListener('resize', scheduleProgress);
 if ('ResizeObserver' in window) new ResizeObserver(scheduleProgress).observe(document.body);
+const jumpTop = document.querySelector('#jump-top');
+const jumpBottom = document.querySelector('#jump-bottom');
+const updateJumpLabels = () => {
+  for (const button of [jumpTop, jumpBottom]) {
+    if (!button) continue;
+    const label = t(button === jumpTop ? 'Ke atas' : 'Ke bawah');
+    button.setAttribute('aria-label', label);
+    button.title = label;
+  }
+};
+jumpTop?.addEventListener('click', () => window.scrollTo({top: 0, behavior: motionEnabled() ? 'smooth' : 'auto'}));
+jumpBottom?.addEventListener('click', () => window.scrollTo({top: document.documentElement.scrollHeight, behavior: motionEnabled() ? 'smooth' : 'auto'}));
+updateJumpLabels();
 updateProgress();
 enhanceMotion();
 document.addEventListener('languagechange', () => {
   setFocus(document.querySelector('[data-focus][aria-pressed=true]'), false);
   document.querySelector('#portrait-flip-label').textContent = t(flipButton.getAttribute('aria-expanded') === 'true' ? 'LIHAT FOTO' : 'KENALI SAYA');
+  updateJumpLabels();
 });
 
 const contactForm = document.querySelector('#contact-form');
