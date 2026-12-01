@@ -2,6 +2,12 @@ import { language, locale, t, translateTree } from './i18n.js';
 
 const entries = [
   {
+    date: '2026-12-01', category: 'project', tag: 'PROYEK',
+    title: 'Kegunaan Ruang Layanan dijelaskan',
+    summary: 'README GitHub dan detail portfolio kini menjelaskan bagaimana Ruang Layanan membantu memusatkan permintaan dan melacak statusnya.',
+    details: ['Contoh penggunaan mencakup help desk internal seperti dukungan IT atau layanan administrasi.'],
+  },
+  {
     date: '2026-11-30', category: 'project', tag: 'PROYEK',
     title: 'Ruang Layanan mendapat pratinjau dan status pengembangan',
     summary: 'Kartu Ruang Layanan kini menampilkan pratinjau dashboard dan status “Masih dikembangkan”.',

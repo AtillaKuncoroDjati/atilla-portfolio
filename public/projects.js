@@ -51,8 +51,8 @@ export const catalog = {
     image: '/assets/projects/ruang-layanan.svg', imageAlt: 'Dashboard petugas Ruang Layanan dengan ringkasan dan daftar permintaan demo', imageWidth: 1180, imageHeight: 760,
     title: 'Ruang Layanan', category: 'web', art: 'REQUESTS.\nREVIEWED.', stack: ['JavaScript', 'Node.js', 'SQLite'],
     status: 'MASIH DIKEMBANGKAN',
-    summary: 'Demo aplikasi untuk mengelola permintaan layanan dari pengajuan hingga keputusan, lengkap dengan riwayat audit.',
-    purpose: 'Menyatukan pengajuan, peninjauan petugas, keputusan, dan riwayat setiap permintaan dalam satu alur.',
+    summary: 'Membantu pemohon mengirim dan memantau permintaan layanan, sekaligus membantu petugas meninjau serta mencatat keputusan.',
+    purpose: 'Berguna untuk mendigitalkan help desk internal—seperti dukungan IT atau layanan administrasi—agar permintaan tidak tercecer dan statusnya mudah dilacak.',
     features: ['Pemohon dapat membuat, memantau, dan membatalkan pengajuan yang masih menunggu.', 'Petugas dapat memfilter permintaan, memberi keputusan, dan mencatat alasannya.', 'Setiap pengajuan dan keputusan tersimpan dalam riwayat audit.', 'Petugas dapat mengunduh daftar permintaan sesuai filter sebagai CSV.'],
     approach: 'Antarmuka menggunakan HTML, CSS, dan JavaScript. Server Node.js menyediakan REST API, sedangkan SQLite menyimpan akun demo, permintaan, sesi, dan riwayat.',
     note: 'Proyek ini masih dalam tahap pengembangan dan ditujukan untuk latihan lokal. Jangan gunakan data pribadi atau data sungguhan.'
