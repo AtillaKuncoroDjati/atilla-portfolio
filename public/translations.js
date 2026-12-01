@@ -55,7 +55,7 @@ export const english = {
   'Berangkat dari kebutuhan pengguna. Saya merancang user flow, wireframe, dan prototipe, lalu menguji kemudahannya dengan SUS.':'Starting with user needs. I design user flows, wireframes, and prototypes, then evaluate usability with SUS.',
   'Mencari pola di balik angka. Saya mengeksplorasi data dengan Python, SQL, dan Jupyter, termasuk klasifikasi banjir Jakarta.':'Finding patterns behind the numbers. I explore data with Python, SQL, and Jupyter, including flood classification in Jakarta.',
   'Lihat proyek web':'Explore web projects','Lihat proyek web ↗':'Explore web projects ↗','Lihat pengalaman UI/UX ↗':'Explore my UI/UX experience ↗','Lihat eksplorasi data ↗':'Explore data projects ↗',
-  'JELAJAHI KARYA':'EXPLORE PROJECTS','UNDUH CV':'DOWNLOAD CV','Jakarta Barat, Indonesia':'West Jakarta, Indonesia',
+  'JELAJAHI KARYA':'EXPLORE PROJECTS','UNDUH RESUME':'DOWNLOAD RESUME','Jakarta Barat, Indonesia':'West Jakarta, Indonesia',
   'Foto Atilla Kuncoro Djati, mengenakan jas dan dasi':'Portrait of Atilla Kuncoro Djati in a suit and tie',
   'IDE.':'IDEAS.','EKSPERIMEN.':'EXPERIMENTS.','JADI KARYA.':'MADE REAL.',
   'PENDIDIKAN':'EDUCATION','PENGALAMAN':'EXPERIENCE','Teknik Informatika':'Informatics Engineering',

@@ -231,7 +231,7 @@ async function loadProfile() {
     }
     const resume = safePublicUrl(profile.resume);
     if (resume) {
-      const link = $('#resume-link'); link.href = resume; link.download = 'CV-Atilla-Kuncoro-Djati.pdf'; link.hidden = false;
+      const link = $('#resume-link'); link.href = resume; link.download = 'Resume-Atilla-Kuncoro-Djati.pdf'; link.hidden = false;
     }
     let count = 0;
     const container = $('#records-content');
