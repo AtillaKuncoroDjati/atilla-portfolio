@@ -396,3 +396,6 @@ html[data-theme=dark] .device-link{color:var(--accent-copy)}
 .contact-location:hover{transform:none;background:#121215;color:#f3efe6}
 @media(max-width:700px){.portrait-hero .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;margin-top:18px}.portrait-hero .hero-actions .button{width:100%;min-width:0;min-height:48px;padding:10px 12px;gap:8px;font-size:11px;letter-spacing:.1px}.portrait-hero .hero-actions .button>span{flex:none;font-size:21px}.portrait-hero .hero-location{flex-wrap:wrap;gap:10px 14px;margin-top:20px}.portrait-hero .hero-location>a{margin-left:auto;padding-left:0}}
 @media(max-width:360px){.portrait-hero .hero-actions{grid-template-columns:1fr;gap:10px}.portrait-hero .hero-actions .button{font-size:12px;padding-inline:14px}}
+/* Macro Studio banner uses the full artwork area. */
+.project-card[data-project="MacroStudio"] .card-art.card-art-preview{padding:0;background:#17171b}
+.project-card[data-project="MacroStudio"] .card-art-preview img{border:0;object-fit:cover}
