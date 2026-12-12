@@ -399,3 +399,5 @@ html[data-theme=dark] .device-link{color:var(--accent-copy)}
 /* Macro Studio banner uses the full artwork area. */
 .project-card[data-project="MacroStudio"] .card-art.card-art-preview{padding:0;background:#17171b}
 .project-card[data-project="MacroStudio"] .card-art-preview img{border:0;object-fit:cover}
+.card-art.card-art-full-bleed{padding:0!important;border:0;background:transparent}
+.card-art-full-bleed img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;border:0}
