@@ -22,10 +22,7 @@ export const catalog = {
     documentation: 'https://github.com/AtillaKuncoroDjati/Bening-Studio/blob/main/README.md',
     usage: ['Unduh paket Windows x64 dari rilis GitHub, ekstrak ZIP, lalu jalankan Bening Studio.', 'Buka gambar, tentukan penghapusan background atau perubahan ukuran, lalu pilih pemrosesan GPU/CPU sesuai perangkat.', 'Periksa pratinjau gambar asli dan hasil, sesuaikan pengaturan tepi bila diperlukan, lalu simpan sebagai PNG transparan.'],
     image: '/assets/projects/bening-studio-banner.png', imageAlt: 'Banner Bening Studio dengan pratinjau penghapusan latar foto harimau secara lokal', imageWidth: 1344, imageHeight: 756,
-    gallery: [
-      {image:'/assets/projects/bening-studio-screen.png',caption:'Tampilan aplikasi Bening Studio untuk memilih gambar, mengatur hasil, membandingkan pratinjau, dan menyimpan PNG.'},
-      {image:'/assets/bening-studio.png',caption:'Pratinjau antarmuka Bening Studio.'}
-    ]
+    gallery: [{image:'/assets/projects/bening-studio-screen.png',caption:'Tampilan aplikasi Bening Studio untuk memilih gambar, mengatur hasil, membandingkan pratinjau, dan menyimpan PNG.'}]
   },
   MacroStudio: {
     title: 'Macro Studio', category: 'desktop', art: 'DESKTOP\nRECORDER.', stack: ['Python', 'Tkinter', 'Windows'],
