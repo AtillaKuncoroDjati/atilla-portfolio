@@ -23,6 +23,18 @@ export const catalog = {
     usage: ['Unduh paket Windows x64 dari rilis GitHub, ekstrak ZIP, lalu jalankan Bening Studio.', 'Buka gambar, tentukan penghapusan background atau perubahan ukuran, lalu pilih pemrosesan GPU/CPU sesuai perangkat.', 'Periksa pratinjau gambar asli dan hasil, sesuaikan pengaturan tepi bila diperlukan, lalu simpan sebagai PNG transparan.'],
     image: '/assets/bening-studio.png', imageAlt: 'Pratinjau antarmuka Bening Studio'
   },
+  MacroStudio: {
+    title: 'Macro Studio', category: 'desktop', art: 'DESKTOP\nRECORDER.', stack: ['Python', 'Tkinter', 'Windows'],
+    summary: 'Perekam macro desktop Windows dengan pemilihan jendela target, playback yang dapat ditinjau, shortcut kustom, dan berkas macro .mcr.',
+    purpose: 'Membantu mengulang rangkaian aksi desktop yang rutin melalui rekaman mouse dan keyboard pada jendela yang dipilih.',
+    features: ['Rekam klik, gerakan mouse, scroll, dan tombol keyboard.', 'Pilih aplikasi target dan tinjau langkah sebelum playback.', 'Atur kecepatan, jumlah putaran, dan shortcut global.', 'Simpan serta buka macro .mcr dengan validasi format dan checksum.'],
+    approach: 'Aplikasi desktop Windows dibangun dengan Python dan Tkinter. Versi rilis tersedia sebagai satu file EXE di GitHub Releases.',
+    note: 'Macro mengirim input seperti pengguna dan dapat mengaktifkan kembali jendela target saat playback. Tinjau langkah dahulu dan hentikan macro sebelum menggunakan aplikasi lain.',
+    image: '/assets/projects/macro-studio-banner.png', imageAlt: 'Banner Macro Studio dengan maskot Aemeath dan judul Windows desktop macro recorder', imageWidth: 1600, imageHeight: 900,
+    gallery: [{image:'/assets/projects/macro-studio-screen.png',caption:'Tampilan akhir aplikasi Macro Studio dengan kontrol rekam, pemilihan target, playback, dan daftar langkah.'}],
+    documentation: 'https://github.com/AtillaKuncoroDjati/MacroStudio/blob/main/README.md',
+    downloadUrl: 'https://github.com/AtillaKuncoroDjati/MacroStudio/releases/tag/v1.0.0'
+  },
   EduSkillWebsite: {
     image: '/assets/projects/eduskill-dashboard.png', imageAlt: 'Dashboard administrator EduSkill dengan statistik kursus, pengguna, enrollment, dan notifikasi kuis', imageWidth: 1919, imageHeight: 943,
     title: 'EduSkill', category: 'web', art: 'LEARN.\nREPEAT.', stack: ['Laravel', 'PHP', 'Blade', 'MySQL', 'JavaScript'],

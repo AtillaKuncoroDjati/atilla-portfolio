@@ -11,6 +11,22 @@
   },
   "repos": [
     {
+      "name": "MacroStudio",
+      "description": "Perekam macro desktop Windows dengan pemilihan jendela target, playback yang dapat ditinjau, shortcut kustom, dan berkas macro .mcr.",
+      "html_url": "https://github.com/AtillaKuncoroDjati/MacroStudio",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-12T00:00:00Z",
+      "pushed_at": "2026-12-12T00:00:00Z",
+      "fork": false,
+      "archived": false,
+      "topics": [
+        "windows",
+        "macro-recorder"
+      ]
+    },
+    {
       "name": "kozetoon",
       "description": "Pembaca Manga, Manhwa dan Manhua Bahasa Indonesia: website Laravel, katalog Python, dan APK Android lokal tanpa hosting.",
       "html_url": "https://github.com/AtillaKuncoroDjati/kozetoon",
