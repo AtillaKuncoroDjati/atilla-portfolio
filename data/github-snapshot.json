@@ -11,6 +11,19 @@
   },
   "repos": [
     {
+      "name": "kozetoon-releases",
+      "description": "Kanal APK KOZETOON dan catatan versi. Source dikelola terpisah secara private.",
+      "html_url": "https://github.com/AtillaKuncoroDjati/kozetoon-releases",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-12T03:06:07Z",
+      "pushed_at": "2026-12-12T03:06:03Z",
+      "fork": false,
+      "archived": false,
+      "topics": []
+    },
+    {
       "name": "MacroStudio",
       "description": "Perekam macro desktop Windows dengan pemilihan jendela target, playback yang dapat ditinjau, shortcut kustom, dan berkas macro .mcr.",
       "html_url": "https://github.com/AtillaKuncoroDjati/MacroStudio",
@@ -244,7 +257,7 @@
     "html_url": "https://github.com/AtillaKuncoroDjati/Bening-Studio/releases/tag/v2.2.0",
     "published_at": "2026-09-23T12:19:45Z"
   },
-  "updatedAt": "2026-11-30T00:00:00+07:00",
+  "updatedAt": "2026-12-12T03:06:07Z",
   "stale": false,
   "releases": {
     "Bening-Studio": {

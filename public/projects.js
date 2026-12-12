@@ -36,6 +36,23 @@ export const catalog = {
     documentation: 'https://github.com/AtillaKuncoroDjati/MacroStudio/blob/main/README.md',
     downloadUrl: 'https://github.com/AtillaKuncoroDjati/MacroStudio/releases/tag/v1.0.0'
   },
+  'kozetoon-releases': {
+    title: 'KOZETOON Android', category: 'mobile', art: 'ANDROID\nREADER.', stack: ['Android', 'APK', 'GitHub Releases'],
+    summary: 'Aplikasi Android untuk membaca manga, manhwa, dan manhua dengan katalog, bookmark, riwayat baca, serta reader mobile.',
+    purpose: 'Menyediakan tempat membaca cerita di ponsel, menyimpan bookmark dan progres baca, serta melanjutkan cerita dari perangkat yang sama.',
+    features: ['Katalog cerita manga, manhwa, dan manhua.', 'Bookmark, riwayat, dan progres baca.', 'Unduh chapter secara manual untuk dibaca offline.', 'Pemeriksaan update katalog dan versi aplikasi dari dalam aplikasi.'],
+    approach: 'Aplikasi didistribusikan sebagai APK Android melalui GitHub Releases. Repository publik ini berisi kanal unduhan, catatan versi, checksum, dan screenshot; kode sumber aplikasi dikelola terpisah.',
+    note: 'Rilis terbaru saat ini adalah v1.1.3. Lihat catatan rilis untuk perubahan dan checksum APK.',
+    usage: ['Buka Kelola → Versi aplikasi → Cek update.', 'Pilih Unduh update, tunggu pemeriksaan APK selesai, lalu Pasang update.', 'Untuk pemasangan manual, unduh APK dari halaman rilis dan pasang di atas aplikasi yang sudah ada. Jangan uninstall atau hapus data.'],
+    documentation: 'https://github.com/AtillaKuncoroDjati/kozetoon-releases/blob/main/README.md',
+    downloadUrl: 'https://github.com/AtillaKuncoroDjati/kozetoon-releases/releases/latest',
+    image: '/assets/projects/kozetoon-banner.png', imageAlt: 'Banner logo KOZETOON untuk aplikasi pembaca komik Android', imageWidth: 1200, imageHeight: 420,
+    gallery: [
+      {image:'/assets/projects/kozetoon-backup-progress.png',caption:'Progres dan status backup lokal KOZETOON.'},
+      {image:'/assets/projects/kozetoon-gif-profile.png',caption:'Pengaturan crop untuk foto atau GIF profil.'},
+      {image:'/assets/projects/kozetoon-update-notifications.png',caption:'Pengaturan notifikasi versi baru di aplikasi.'}
+    ]
+  },
   EduSkillWebsite: {
     image: '/assets/projects/eduskill-dashboard.png', imageAlt: 'Dashboard administrator EduSkill dengan statistik kursus, pengguna, enrollment, dan notifikasi kuis', imageWidth: 1919, imageHeight: 943,
     title: 'EduSkill', category: 'web', art: 'LEARN.\nREPEAT.', stack: ['Laravel', 'PHP', 'Blade', 'MySQL', 'JavaScript'],
@@ -95,7 +112,7 @@ export const catalog = {
     approach: 'Eksplorasi disusun dalam Jupyter Notebook. Repositori memuat proses analisis, pemodelan, serta visualisasi hasil.'
   }
 };
-export const categoryLabels = { web: 'WEB APPLICATION', desktop: 'DESKTOP APPLICATION', data: 'DATA EXPLORATION', other: 'EXPLORATION' };
+export const categoryLabels = { web: 'WEB APPLICATION', desktop: 'DESKTOP APPLICATION', data: 'DATA EXPLORATION', mobile: 'MOBILE APPLICATION', other: 'EXPLORATION' };
 
 export function safeGitHubUrl(value, fallback = 'https://github.com/' + OWNER) {
   try {

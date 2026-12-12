@@ -13,8 +13,8 @@ Portofolio pribadi Atilla Kuncoro Djati, dengan daftar karya publik yang diambil
 - Layar pembuka dengan logo AKD, lingkaran merah/putih yang bergerak, tagline “WELCOME TO MY WORLD”, dan transisi layar terangkat ke Home. Tampil sekali per sesi, dapat dilewati melalui “Masuk sekarang”, dan langsung dilewati untuk reduced motion. Hanya menunggu font judul dan foto awal; batas waktu menjaga halaman bisa digunakan dalam kurang dari dua detik, tanpa menunggu GitHub atau gambar di bagian bawah.
 - Gambar pratinjau tautan berukuran 1200 × 630 piksel, dengan judul dan deskripsi untuk Discord serta platform yang membaca Open Graph atau Twitter Cards.
 - Kartu proyek dengan screenshot, potongan sudut, serta panah yang selalu terlihat. Seluruh kartu dapat diketuk atau dibuka menggunakan keyboard; filter, pencarian, dan detail proyek tetap tersedia.
-- KOZETOON, KOZENIME, Anime Scrapper Indonesia, dan kanal APK KOZETOON disembunyikan dari daftar proyek. Bening Studio ditampilkan sebagai karya biasa tanpa bagian featured releases.
-- Daftar proyek web, desktop, dan data dari repositori publik.
+- Repository APK KOZETOON ditampilkan sebagai proyek Android; repository kode sumber KOZETOON, KOZENIME, dan Anime Scrapper Indonesia tetap disembunyikan. Bening Studio ditampilkan sebagai karya biasa tanpa bagian featured releases.
+- Daftar proyek web, mobile, desktop, dan data dari repositori publik.
 - Filter kategori dan pencarian berdasarkan nama, deskripsi, serta teknologi.
 - Detail proyek berisi tujuan, fitur, teknologi, dan tautan dokumentasi. Tautan seperti `/#proyek/Bening-Studio` dapat dibagikan langsung.
 - Toolkit berisi Programming, Frontend, Backend, Database, AI & ML, Tools, dan Dev Tools. Programming mencakup JavaScript, Python, PHP, C#, dan C++; Frontend mencakup HTML, CSS, Bootstrap, dan React. AI & ML mencakup Claude, Claude Code, DeepSeek, Gemini, ChatGPT, Codex, Python, NumPy, dan Jupyter Notebook. Tools berisi Figma, VS Code, Canva, Word, Excel, dan PowerPoint. Setiap item memiliki logo berukuran besar, tanpa tombol tambahan pada kartu.
@@ -24,7 +24,7 @@ Portofolio pribadi Atilla Kuncoro Djati, dengan daftar karya publik yang diambil
 - Menu ponsel, dialog dengan dukungan keyboard, serta pengurangan animasi mengikuti preferensi perangkat.
 - Data tersimpan sebagai cadangan saat GitHub tidak tersedia.
 - Unduh CV asli serta tujuh kartu sertifikat/prestasi dengan filter kategori, pratinjau, PDF asli, dan tautan verifikasi penerbit jika tersedia.
-- Screenshot EduSkill, Dentist Appointment, Restaurant Booking, Dashboard Penjualan, Manajemen Sepak Bola, dan Eksplorasi Data Banjir Jakarta pada kartu dan detail proyek.
+- Screenshot KOZETOON, EduSkill, Dentist Appointment, Restaurant Booking, Dashboard Penjualan, Manajemen Sepak Bola, dan Eksplorasi Data Banjir Jakarta pada kartu dan detail proyek.
 
 ## Menjalankan secara lokal
 
@@ -76,7 +76,7 @@ Untuk memeriksa hasil, bagikan URL website sebagai pesan baru dengan pratinjau t
 
 Halaman lebih dahulu memuat `public/data.json`, yang dibuat dari `data/github-snapshot.json` saat build. Setelah itu, halaman meminta data terkini melalui `/api/github`.
 
-Fungsi membaca profil publik dan hingga 100 repositori terbaru milik Atilla. Repositori privat, fork, dan arsip tidak ditampilkan. Repositori profil serta kode website ini disembunyikan dari daftar karya. KOZETOON, KOZENIME, dan Anime Scrapper Indonesia juga disembunyikan melalui aturan bersama di `public/project-visibility.js`, baik pada respons API, salinan statis, maupun daftar serta pencarian proyek. Panel featured release dan pemeriksaan rilis KOZETOON/Bening Studio tidak ditampilkan. Bening Studio tetap tersedia sebagai kartu proyek biasa.
+Fungsi membaca profil publik dan hingga 100 repositori terbaru milik Atilla. Repositori privat, fork, dan arsip tidak ditampilkan. Repositori profil serta kode website ini disembunyikan dari daftar karya. Repository kode sumber KOZETOON, KOZENIME, dan Anime Scrapper Indonesia juga disembunyikan melalui aturan bersama di `public/project-visibility.js`, baik pada respons API, salinan statis, maupun daftar serta pencarian proyek. Repository `kozetoon-releases` ditampilkan sebagai proyek aplikasi Android. Panel featured release dan pemeriksaan rilis KOZETOON/Bening Studio tidak ditampilkan. Bening Studio tetap tersedia sebagai kartu proyek biasa.
 
 Hasil disimpan sementara selama 15 menit. CDN dapat menyajikan hasil sebelumnya sambil memperbarui cache. Jika permintaan GitHub gagal, website memakai salinan tersimpan dan menandainya pada halaman. Tidak diperlukan database.
 

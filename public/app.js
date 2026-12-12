@@ -209,7 +209,7 @@ window.addEventListener('hashchange', followHash);
 
 document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => setCategory(button.dataset.filter)));
 document.addEventListener('portfolio:filter', event => {
-  if (!['web', 'data', 'desktop', 'all'].includes(event.detail)) return;
+  if (!['web', 'data', 'desktop', 'mobile', 'all'].includes(event.detail)) return;
   currentQuery = ''; $('#project-search').value = ''; setCategory(event.detail);
 });
 $('#project-search').addEventListener('input', event => { currentQuery = event.target.value; renderProjects(); });
