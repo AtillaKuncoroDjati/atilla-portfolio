@@ -45,7 +45,6 @@ function renderCard(project) {
   const cover = element('div', 'card-cover');
   const art = element('div', 'card-art');
   art.dataset.category = project.category;
-  if (project.name === 'MacroStudio') art.classList.add('card-art-full-bleed');
   art.append(element('span', 'card-art-word', project.art), element('span', 'card-art-index', index));
   if (project.image) {
     art.classList.add('card-art-preview');
