@@ -39,7 +39,6 @@ function tags(values) {
 function renderCard(project) {
   const index = String(projects.indexOf(project) + 1).padStart(2, '0');
   const article = element('article', 'project-card');
-  article.dataset.project = project.name;
   const link = projectLink(project, '', 'project-card-link');
   link.setAttribute('aria-label', t('Buka proyek') + ' ' + t(project.title));
   const cover = element('div', 'card-cover');
